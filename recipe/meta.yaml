@@ -3,7 +3,7 @@
 
 package:
   name: r-fake
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 398fe5c57ca148244beea14d211ae4d08fc2816f99b7492719ad83c04af5b9d9
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
